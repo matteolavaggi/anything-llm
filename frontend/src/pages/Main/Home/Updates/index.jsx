@@ -30,6 +30,8 @@ function randomPlaceholder() {
 }
 
 export default function Updates() {
+  return null;
+  /*
   const { t } = useTranslation();
   const { isLoading, news } = useNewsItems();
   if (isLoading || !news?.length) return null;
@@ -101,6 +103,7 @@ function AnnouncementCard({
       </div>
     </Link>
   );
+  */
 }
 
 /**

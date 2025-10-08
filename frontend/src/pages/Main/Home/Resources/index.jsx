@@ -4,6 +4,8 @@ import { useTranslation } from "react-i18next";
 import { KEYBOARD_SHORTCUTS_HELP_EVENT } from "@/utils/keyboardShortcuts";
 
 export default function Resources() {
+  return null; // Hide entire section
+  /*
   const { t } = useTranslation();
   const showKeyboardShortcuts = () => {
     window.dispatchEvent(
@@ -45,4 +47,5 @@ export default function Resources() {
       </div>
     </div>
   );
+  */
 }
